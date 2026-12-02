@@ -2,62 +2,62 @@
   "psdirect-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:09:30.882Z"
+    "lastCheckedAt": "2026-12-02T21:52:54.567Z"
   },
   "psdirect-digital": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:09:33.474Z"
+    "lastCheckedAt": "2026-12-02T21:52:57.267Z"
   },
   "bestbuy-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:09:33.591Z"
+    "lastCheckedAt": "2026-12-02T21:52:57.368Z"
   },
   "bestbuy-digital": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:09:33.867Z"
+    "lastCheckedAt": "2026-12-02T21:52:57.549Z"
   },
   "target-disc-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:09:37.145Z"
+    "lastCheckedAt": "2026-12-02T21:53:01.044Z"
   },
   "target-digital-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:09:40.842Z"
+    "lastCheckedAt": "2026-12-02T21:53:04.870Z"
   },
   "walmart-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:09:50.910Z"
+    "lastCheckedAt": "2026-12-02T21:53:15.559Z"
   },
   "amazon-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:09:56.979Z"
+    "lastCheckedAt": "2026-12-02T21:53:22.032Z"
   },
   "gamestop-disc-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:09:59.659Z"
+    "lastCheckedAt": "2026-12-02T21:53:25.017Z"
   },
   "gamestop-digital-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:10:07.387Z"
+    "lastCheckedAt": "2026-12-02T21:53:32.810Z"
   },
   "costco-disc-two-controller": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:10:29.917Z"
+    "lastCheckedAt": "2026-12-02T21:53:52.792Z"
   },
   "costco-digital-two-controller": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:10:32.762Z"
+    "lastCheckedAt": "2026-12-02T21:53:55.650Z"
   },
   "discovered-amazon-b11a5fefec": {
     "status": "unknown",
@@ -132,12 +132,12 @@
   "gamestop-disc-cobalt-star": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:10:14.868Z"
+    "lastCheckedAt": "2026-12-02T21:53:40.717Z"
   },
   "gamestop-digital-flowering-chaos": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:10:22.345Z"
+    "lastCheckedAt": "2026-12-02T21:53:48.284Z"
   },
   "discovered-amazon-8767db2652": {
     "status": "unknown",
@@ -187,7 +187,7 @@
   "bestbuy-disc-6646419": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:09:33.707Z"
+    "lastCheckedAt": "2026-12-02T21:52:57.458Z"
   },
   "discovered-amazon-6d4334f55e": {
     "status": "unknown",
@@ -217,17 +217,17 @@
   "target-disc-flowering-chaos": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:09:44.747Z"
+    "lastCheckedAt": "2026-12-02T21:53:08.879Z"
   },
   "target-digital-flowering-chaos": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:09:48.445Z"
+    "lastCheckedAt": "2026-12-02T21:53:12.506Z"
   },
   "walmart-digital": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:09:53.170Z"
+    "lastCheckedAt": "2026-12-02T21:53:18.141Z"
   },
   "discovered-amazon-c4d8ac8fe3": {
     "status": "unknown",
@@ -262,12 +262,12 @@
   "discovered-amazon-dd3e54247a": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:10:36.333Z"
+    "lastCheckedAt": "2026-12-02T21:53:59.264Z"
   },
   "discovered-amazon-7752682fda": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-02T00:10:39.836Z"
+    "lastCheckedAt": "2026-12-02T21:54:03.010Z"
   },
   "discovered-amazon-f7800a8ad5": {
     "status": "unknown",
