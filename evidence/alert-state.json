@@ -2,62 +2,62 @@
   "psdirect-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:42:23.747Z"
+    "lastCheckedAt": "2026-12-04T11:11:01.425Z"
   },
   "psdirect-digital": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:42:26.319Z"
+    "lastCheckedAt": "2026-12-04T11:11:03.887Z"
   },
   "bestbuy-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:42:26.402Z"
+    "lastCheckedAt": "2026-12-04T11:11:04.028Z"
   },
   "bestbuy-digital": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:42:26.598Z"
+    "lastCheckedAt": "2026-12-04T11:11:04.176Z"
   },
   "target-disc-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:42:30.127Z"
+    "lastCheckedAt": "2026-12-04T11:11:07.099Z"
   },
   "target-digital-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:42:34.629Z"
+    "lastCheckedAt": "2026-12-04T11:11:11.271Z"
   },
   "walmart-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:42:46.359Z"
+    "lastCheckedAt": "2026-12-04T11:11:21.383Z"
   },
   "amazon-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:42:53.829Z"
+    "lastCheckedAt": "2026-12-04T11:11:27.030Z"
   },
   "gamestop-disc-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:42:56.779Z"
+    "lastCheckedAt": "2026-12-04T11:11:29.468Z"
   },
   "gamestop-digital-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:43:04.351Z"
+    "lastCheckedAt": "2026-12-04T11:11:36.819Z"
   },
   "costco-disc-two-controller": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:43:27.336Z"
+    "lastCheckedAt": "2026-12-04T11:11:59.068Z"
   },
   "costco-digital-two-controller": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:43:30.229Z"
+    "lastCheckedAt": "2026-12-04T11:12:01.592Z"
   },
   "discovered-amazon-b11a5fefec": {
     "status": "unknown",
@@ -132,12 +132,12 @@
   "gamestop-disc-cobalt-star": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:43:11.985Z"
+    "lastCheckedAt": "2026-12-04T11:11:43.947Z"
   },
   "gamestop-digital-flowering-chaos": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:43:19.496Z"
+    "lastCheckedAt": "2026-12-04T11:11:51.739Z"
   },
   "discovered-amazon-8767db2652": {
     "status": "unknown",
@@ -187,7 +187,7 @@
   "bestbuy-disc-6646419": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:42:26.497Z"
+    "lastCheckedAt": "2026-12-04T11:11:04.106Z"
   },
   "discovered-amazon-6d4334f55e": {
     "status": "unknown",
@@ -217,17 +217,17 @@
   "target-disc-flowering-chaos": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:42:38.623Z"
+    "lastCheckedAt": "2026-12-04T11:11:14.708Z"
   },
   "target-digital-flowering-chaos": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:42:42.613Z"
+    "lastCheckedAt": "2026-12-04T11:11:18.497Z"
   },
   "walmart-digital": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-03T21:42:49.382Z"
+    "lastCheckedAt": "2026-12-04T11:11:23.543Z"
   },
   "discovered-amazon-c4d8ac8fe3": {
     "status": "unknown",
