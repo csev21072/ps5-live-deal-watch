@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-05T12:27:09.567Z",
-  "runId": "47519550114",
+  "checkedAt": "2026-12-05T20:49:28.662Z",
+  "runId": "47567442541",
   "runAttempt": 1,
   "triggerType": "schedule",
   "zip": "85001",
@@ -29,8 +29,8 @@
       },
       {
         "retailer": "Amazon",
-        "status": "inspected-no-matching-products",
-        "found": 0
+        "status": "inspected",
+        "found": 2
       },
       {
         "retailer": "GameStop",
@@ -97,14 +97,14 @@
       },
       {
         "retailer": "Amazon",
-        "status": "no-product-confirmed",
-        "attemptedPages": 1,
+        "status": "product-pages-inspected-checkout-unverified",
+        "attemptedPages": 3,
         "unreadablePages": 0,
         "blockedPages": 0,
-        "productIdentifiedPages": 0,
+        "productIdentifiedPages": 2,
         "checkoutInspectedPages": 0,
         "verifiedOrderableOffers": 0,
-        "discoveryStatus": "inspected-no-matching-products"
+        "discoveryStatus": "inspected"
       },
       {
         "retailer": "GameStop",
@@ -136,7 +136,7 @@
       "retailer": "PlayStation Direct",
       "kind": "disc",
       "url": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
-      "checkedAt": "2026-12-05T12:26:06.768Z",
+      "checkedAt": "2026-12-05T20:48:16.331Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": false,
@@ -187,7 +187,7 @@
       "retailer": "PlayStation Direct",
       "kind": "digital",
       "url": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
-      "checkedAt": "2026-12-05T12:26:09.292Z",
+      "checkedAt": "2026-12-05T20:48:19.233Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": false,
@@ -238,7 +238,7 @@
       "retailer": "Best Buy",
       "kind": "disc",
       "url": "https://www.bestbuy.com/product/playstation-5-slim-console/JXHQ3CCTYR/sku/6566039",
-      "checkedAt": "2026-12-05T12:26:09.380Z",
+      "checkedAt": "2026-12-05T20:48:19.443Z",
       "source": "unreadable",
       "researchOnly": false,
       "blocked": true,
@@ -289,7 +289,7 @@
       "retailer": "Best Buy",
       "kind": "disc",
       "url": "https://www.bestbuy.com/product/playstation-5-slim-console-1tb/6646419",
-      "checkedAt": "2026-12-05T12:26:09.465Z",
+      "checkedAt": "2026-12-05T20:48:19.620Z",
       "source": "unreadable",
       "researchOnly": false,
       "blocked": true,
@@ -340,7 +340,7 @@
       "retailer": "Best Buy",
       "kind": "digital",
       "url": "https://www.bestbuy.com/product/playstation-5-slim-console-digital-edition-825gb/JXHQ37TYYL",
-      "checkedAt": "2026-12-05T12:26:09.547Z",
+      "checkedAt": "2026-12-05T20:48:19.737Z",
       "source": "unreadable",
       "researchOnly": false,
       "blocked": true,
@@ -391,7 +391,7 @@
       "retailer": "Target",
       "kind": "disc",
       "url": "https://www.target.com/p/playstation-5-nba-2k26-disc-bundle-console/-/A-94907150",
-      "checkedAt": "2026-12-05T12:26:13.039Z",
+      "checkedAt": "2026-12-05T20:48:22.948Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": false,
@@ -442,7 +442,7 @@
       "retailer": "Target",
       "kind": "digital",
       "url": "https://www.target.com/p/-/A-93150909",
-      "checkedAt": "2026-12-05T12:26:16.660Z",
+      "checkedAt": "2026-12-05T20:48:27.449Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": false,
@@ -493,7 +493,7 @@
       "retailer": "Target",
       "kind": "disc",
       "url": "https://www.target.com/p/-/A-94967680",
-      "checkedAt": "2026-12-05T12:26:21.148Z",
+      "checkedAt": "2026-12-05T20:48:31.757Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": false,
@@ -544,7 +544,7 @@
       "retailer": "Target",
       "kind": "digital",
       "url": "https://www.target.com/p/-/A-94967679",
-      "checkedAt": "2026-12-05T12:26:25.293Z",
+      "checkedAt": "2026-12-05T20:48:35.640Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": false,
@@ -595,7 +595,7 @@
       "retailer": "Walmart",
       "kind": "disc",
       "url": "https://www.walmart.com/blocked",
-      "checkedAt": "2026-12-05T12:26:28.065Z",
+      "checkedAt": "2026-12-05T20:48:39.205Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": true,
@@ -646,7 +646,7 @@
       "retailer": "Walmart",
       "kind": "digital",
       "url": "https://www.walmart.com/blocked",
-      "checkedAt": "2026-12-05T12:26:30.906Z",
+      "checkedAt": "2026-12-05T20:48:42.006Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": true,
@@ -697,13 +697,13 @@
       "retailer": "Amazon",
       "kind": "disc",
       "url": "https://www.amazon.com/dp/B0FRGTYSL5",
-      "checkedAt": "2026-12-05T12:26:33.145Z",
+      "checkedAt": "2026-12-05T20:48:46.094Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": false,
       "unavailable": false,
       "diagnostic": {
-        "status": "product-not-confirmed"
+        "status": "price-unreadable"
       },
       "price": null,
       "productEvidence": {
@@ -748,7 +748,7 @@
       "retailer": "GameStop",
       "kind": "disc",
       "url": "https://www.gamestop.com/consoles-hardware/playstation-5/consoles/products/sony-playstation-5-console-1tb-disc-edition---astro-bot-bundle/422135.html",
-      "checkedAt": "2026-12-05T12:26:36.032Z",
+      "checkedAt": "2026-12-05T20:48:48.762Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": false,
@@ -799,7 +799,7 @@
       "retailer": "GameStop",
       "kind": "digital",
       "url": "https://www.gamestop.com/consoles-hardware/playstation-5/consoles/products/sony-playstation-5-slim-digital-edition---fortnite-cobalt-star-bundle/20016240.html",
-      "checkedAt": "2026-12-05T12:26:43.908Z",
+      "checkedAt": "2026-12-05T20:48:56.236Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": false,
@@ -850,7 +850,7 @@
       "retailer": "GameStop",
       "kind": "disc",
       "url": "https://www.gamestop.com/consoles-hardware/playstation-5/consoles/products/sony-playstation-5-slim-console-disc-edition---fortnite-cobalt-star-bundle/20016239.html",
-      "checkedAt": "2026-12-05T12:26:51.405Z",
+      "checkedAt": "2026-12-05T20:49:03.912Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": false,
@@ -901,7 +901,7 @@
       "retailer": "GameStop",
       "kind": "digital",
       "url": "https://www.gamestop.com/consoles-hardware/playstation-5/consoles/products/sony-playstation-5-slim-console-digital-edition---fortnite-flowering-chaos-bundle/20028327.html",
-      "checkedAt": "2026-12-05T12:26:58.964Z",
+      "checkedAt": "2026-12-05T20:49:11.278Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": false,
@@ -952,7 +952,7 @@
       "retailer": "Costco",
       "kind": "disc",
       "url": "https://sameday.costco.com/",
-      "checkedAt": "2026-12-05T12:27:06.726Z",
+      "checkedAt": "2026-12-05T20:49:18.787Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": false,
@@ -1003,7 +1003,7 @@
       "retailer": "Costco",
       "kind": "digital",
       "url": "https://sameday.costco.com/",
-      "checkedAt": "2026-12-05T12:27:09.535Z",
+      "checkedAt": "2026-12-05T20:49:21.483Z",
       "source": "live-retailer-purchase-surface",
       "researchOnly": false,
       "blocked": false,
@@ -1020,6 +1020,108 @@
       },
       "probe": {
         "status": "edition-not-confirmed",
+        "cartActionCount": 0,
+        "enabledCartActions": 0,
+        "fulfillmentNavigationCount": 0,
+        "checkoutResearchObserved": false,
+        "cartControlsStatus": "not-observed",
+        "matchingCartRows": 0,
+        "cartItemSkuMatched": false,
+        "cartItemPriceMatched": false,
+        "cartQuantityOne": false,
+        "checkoutControlEnabled": false,
+        "selectedPhoenixFulfillment": false,
+        "verifiedPurchase": false
+      },
+      "priceHint": {
+        "status": "not-run"
+      },
+      "sonyPrice": {
+        "status": "not-run"
+      },
+      "sonyFacts": {
+        "officialProductPage": false,
+        "editionHint": "unknown",
+        "storageHint": null,
+        "slimModelHint": false
+      },
+      "verdict": {
+        "qualifies": false
+      }
+    },
+    {
+      "id": "discovered-amazon-dd3e54247a",
+      "retailer": "Amazon",
+      "kind": "digital",
+      "url": "https://www.amazon.com/PS5-Digital-Ragnar%C3%B6k-Bundle-PlayStation-5/dp/B0BHBWSJN3/ref=sr_1_1",
+      "checkedAt": "2026-12-05T20:49:25.256Z",
+      "source": "live-retailer-purchase-surface",
+      "researchOnly": false,
+      "blocked": false,
+      "unavailable": false,
+      "diagnostic": {
+        "status": "price-unreadable"
+      },
+      "price": null,
+      "productEvidence": {
+        "editionHint": "digital",
+        "storageHint": null,
+        "extraControllerHint": false,
+        "productHeadingObserved": true
+      },
+      "probe": {
+        "status": "cart-action-enabled-unverified",
+        "cartActionCount": 1,
+        "enabledCartActions": 1,
+        "fulfillmentNavigationCount": 1,
+        "checkoutResearchObserved": false,
+        "cartControlsStatus": "not-observed",
+        "matchingCartRows": 0,
+        "cartItemSkuMatched": false,
+        "cartItemPriceMatched": false,
+        "cartQuantityOne": false,
+        "checkoutControlEnabled": false,
+        "selectedPhoenixFulfillment": false,
+        "verifiedPurchase": false
+      },
+      "priceHint": {
+        "status": "not-run"
+      },
+      "sonyPrice": {
+        "status": "not-run"
+      },
+      "sonyFacts": {
+        "officialProductPage": false,
+        "editionHint": "unknown",
+        "storageHint": null,
+        "slimModelHint": false
+      },
+      "verdict": {
+        "qualifies": false
+      }
+    },
+    {
+      "id": "discovered-amazon-fe75247500",
+      "retailer": "Amazon",
+      "kind": "digital",
+      "url": "https://www.amazon.com/Sony-Playstation-Digital-Wireless-Controller/dp/B09CYLL41S/ref=sr_1_9",
+      "checkedAt": "2026-12-05T20:49:28.624Z",
+      "source": "live-retailer-purchase-surface",
+      "researchOnly": false,
+      "blocked": false,
+      "unavailable": true,
+      "diagnostic": {
+        "status": "unavailable"
+      },
+      "price": null,
+      "productEvidence": {
+        "editionHint": "digital",
+        "storageHint": "825GB",
+        "extraControllerHint": false,
+        "productHeadingObserved": true
+      },
+      "probe": {
+        "status": "cart-action-not-found",
         "cartActionCount": 0,
         "enabledCartActions": 0,
         "fulfillmentNavigationCount": 0,
@@ -1133,6 +1235,28 @@
       {
         "id": "target-digital-flowering-chaos",
         "retailer": "Target",
+        "kind": "digital",
+        "price": null,
+        "baseTarget": 450,
+        "priceVsBaseTarget": null,
+        "status": "price-unreadable",
+        "checkoutVerified": false,
+        "alertEligible": false
+      },
+      {
+        "id": "discovered-amazon-dd3e54247a",
+        "retailer": "Amazon",
+        "kind": "digital",
+        "price": null,
+        "baseTarget": 450,
+        "priceVsBaseTarget": null,
+        "status": "price-unreadable",
+        "checkoutVerified": false,
+        "alertEligible": false
+      },
+      {
+        "id": "discovered-amazon-fe75247500",
+        "retailer": "Amazon",
         "kind": "digital",
         "price": null,
         "baseTarget": 450,
