@@ -27,4 +27,4 @@ A successful scan does **not** mean all retailers were readable or Phoenix check
 | GameStop | gamestop-digital-flowering-chaos | No alert: candidate-needs-fulfillment-verification |
 | Costco | costco-disc-two-controller | No alert: product-not-confirmed |
 | Costco | costco-digital-two-controller | No alert: product-not-confirmed |
-| Amazon | discovered-amazon-fdb313de5b | No alert: unavailable |
+| Amazon | discovered-amazon-fe75247500 | No alert: unavailable |
