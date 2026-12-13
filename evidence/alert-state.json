@@ -2,62 +2,62 @@
   "psdirect-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:07.496Z"
+    "lastCheckedAt": "2026-12-13T10:10:11.624Z"
   },
   "psdirect-digital": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:09.908Z"
+    "lastCheckedAt": "2026-12-13T10:10:14.348Z"
   },
   "bestbuy-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:09.992Z"
+    "lastCheckedAt": "2026-12-13T10:10:14.461Z"
   },
   "bestbuy-digital": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:10.140Z"
+    "lastCheckedAt": "2026-12-13T10:10:14.659Z"
   },
   "target-disc-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:13.249Z"
+    "lastCheckedAt": "2026-12-13T10:10:18.214Z"
   },
   "target-digital-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:16.891Z"
+    "lastCheckedAt": "2026-12-13T10:10:22.344Z"
   },
   "walmart-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:27.343Z"
+    "lastCheckedAt": "2026-12-13T10:10:33.809Z"
   },
   "amazon-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:33.829Z"
+    "lastCheckedAt": "2026-12-13T10:10:39.856Z"
   },
   "gamestop-disc-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:36.583Z"
+    "lastCheckedAt": "2026-12-13T10:10:42.971Z"
   },
   "gamestop-digital-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:44.075Z"
+    "lastCheckedAt": "2026-12-13T10:10:50.747Z"
   },
   "costco-disc-two-controller": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:37:06.671Z"
+    "lastCheckedAt": "2026-12-13T10:11:13.612Z"
   },
   "costco-digital-two-controller": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:37:09.346Z"
+    "lastCheckedAt": "2026-12-13T10:11:16.734Z"
   },
   "discovered-amazon-b11a5fefec": {
     "status": "unknown",
@@ -132,12 +132,12 @@
   "gamestop-disc-cobalt-star": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:51.403Z"
+    "lastCheckedAt": "2026-12-13T10:10:58.210Z"
   },
   "gamestop-digital-flowering-chaos": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:58.841Z"
+    "lastCheckedAt": "2026-12-13T10:11:05.700Z"
   },
   "discovered-amazon-8767db2652": {
     "status": "unknown",
@@ -162,7 +162,7 @@
   "discovered-amazon-6a53b6951e": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:37:13.121Z"
+    "lastCheckedAt": "2026-12-13T10:11:20.404Z"
   },
   "discovered-amazon-b43b59e65d": {
     "status": "unknown",
@@ -187,7 +187,7 @@
   "bestbuy-disc-6646419": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:10.067Z"
+    "lastCheckedAt": "2026-12-13T10:10:14.553Z"
   },
   "discovered-amazon-6d4334f55e": {
     "status": "unknown",
@@ -217,17 +217,17 @@
   "target-disc-flowering-chaos": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:20.548Z"
+    "lastCheckedAt": "2026-12-13T10:10:26.666Z"
   },
   "target-digital-flowering-chaos": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:24.106Z"
+    "lastCheckedAt": "2026-12-13T10:10:30.782Z"
   },
   "walmart-digital": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-12T22:36:29.623Z"
+    "lastCheckedAt": "2026-12-13T10:10:36.193Z"
   },
   "discovered-amazon-c4d8ac8fe3": {
     "status": "unknown",
@@ -328,5 +328,10 @@
     "status": "unknown",
     "lastAlert": null,
     "lastCheckedAt": "2026-12-09T02:01:25.283Z"
+  },
+  "discovered-amazon-7c6c9d4cf7": {
+    "status": "unknown",
+    "lastAlert": null,
+    "lastCheckedAt": "2026-12-13T10:11:23.904Z"
   }
 }
