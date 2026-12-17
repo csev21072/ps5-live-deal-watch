@@ -2,62 +2,62 @@
   "psdirect-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:29:33.920Z"
+    "lastCheckedAt": "2026-12-17T06:24:27.234Z"
   },
   "psdirect-digital": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:29:36.306Z"
+    "lastCheckedAt": "2026-12-17T06:24:29.630Z"
   },
   "bestbuy-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:29:36.383Z"
+    "lastCheckedAt": "2026-12-17T06:24:29.736Z"
   },
   "bestbuy-digital": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:29:36.526Z"
+    "lastCheckedAt": "2026-12-17T06:24:29.942Z"
   },
   "target-disc-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:29:39.768Z"
+    "lastCheckedAt": "2026-12-17T06:24:33.155Z"
   },
   "target-digital-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:29:44.209Z"
+    "lastCheckedAt": "2026-12-17T06:24:36.737Z"
   },
   "walmart-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:29:55.999Z"
+    "lastCheckedAt": "2026-12-17T06:24:46.800Z"
   },
   "amazon-disc": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:30:01.856Z"
+    "lastCheckedAt": "2026-12-17T06:24:52.857Z"
   },
   "gamestop-disc-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:30:04.433Z"
+    "lastCheckedAt": "2026-12-17T06:24:55.739Z"
   },
   "gamestop-digital-bundle": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:30:11.715Z"
+    "lastCheckedAt": "2026-12-17T06:25:03.123Z"
   },
   "costco-disc-two-controller": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:30:33.927Z"
+    "lastCheckedAt": "2026-12-17T06:25:25.438Z"
   },
   "costco-digital-two-controller": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:30:36.549Z"
+    "lastCheckedAt": "2026-12-17T06:25:28.167Z"
   },
   "discovered-amazon-b11a5fefec": {
     "status": "unknown",
@@ -132,17 +132,17 @@
   "gamestop-disc-cobalt-star": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:30:19.011Z"
+    "lastCheckedAt": "2026-12-17T06:25:10.452Z"
   },
   "gamestop-digital-flowering-chaos": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:30:26.259Z"
+    "lastCheckedAt": "2026-12-17T06:25:17.806Z"
   },
   "discovered-amazon-8767db2652": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-14T02:08:24.788Z"
+    "lastCheckedAt": "2026-12-17T06:25:35.338Z"
   },
   "discovered-amazon-92645997f1": {
     "status": "unknown",
@@ -162,7 +162,7 @@
   "discovered-amazon-6a53b6951e": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-14T02:08:21.337Z"
+    "lastCheckedAt": "2026-12-17T06:25:31.970Z"
   },
   "discovered-amazon-b43b59e65d": {
     "status": "unknown",
@@ -187,7 +187,7 @@
   "bestbuy-disc-6646419": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:29:36.456Z"
+    "lastCheckedAt": "2026-12-17T06:24:29.838Z"
   },
   "discovered-amazon-6d4334f55e": {
     "status": "unknown",
@@ -217,17 +217,17 @@
   "target-disc-flowering-chaos": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:29:48.208Z"
+    "lastCheckedAt": "2026-12-17T06:24:40.187Z"
   },
   "target-digital-flowering-chaos": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:29:52.156Z"
+    "lastCheckedAt": "2026-12-17T06:24:43.689Z"
   },
   "walmart-digital": {
     "status": "unknown",
     "lastAlert": null,
-    "lastCheckedAt": "2026-12-17T00:29:58.090Z"
+    "lastCheckedAt": "2026-12-17T06:24:49.038Z"
   },
   "discovered-amazon-c4d8ac8fe3": {
     "status": "unknown",
