@@ -1463,5 +1463,19 @@
     "verifiedOffers": 0,
     "incompleteCoverage": true,
     "gapSincePreviousHours": 6.41
+  },
+  {
+    "checkedAt": "2026-12-22T09:22:51.266Z",
+    "runId": "51020898190",
+    "runAttempt": 1,
+    "triggerType": "schedule",
+    "attemptedPages": 19,
+    "retailersAttempted": 7,
+    "readableProductPages": 11,
+    "blockedPages": 5,
+    "unreadablePages": 3,
+    "verifiedOffers": 0,
+    "incompleteCoverage": true,
+    "gapSincePreviousHours": 7.64
   }
 ]
