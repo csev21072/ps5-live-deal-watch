@@ -28,4 +28,4 @@ A successful scan does **not** mean all retailers were readable or Phoenix check
 | Costco | costco-disc-two-controller | No alert: product-not-confirmed |
 | Costco | costco-digital-two-controller | No alert: product-not-confirmed |
 | Amazon | discovered-amazon-6a53b6951e | No alert: price-unreadable |
-| Amazon | discovered-amazon-5f27c3e719 | No alert: unavailable |
+| Amazon | discovered-amazon-fe75247500 | No alert: unavailable |
